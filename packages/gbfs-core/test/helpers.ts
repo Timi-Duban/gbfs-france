@@ -1,3 +1,5 @@
+import { catalogSchema } from '../src/catalog/schema';
+import fixtureCatalog from './fixtures/catalog.json';
 import v1Discovery from './fixtures/v1/gbfs.json';
 import v1Info from './fixtures/v1/station_information.json';
 import v1Status from './fixtures/v1/station_status.json';
@@ -21,6 +23,9 @@ import type { FetchLike } from '../src/types';
 
 /** Clock the fixtures were captured at, in epoch ms. */
 export const FIXTURE_NOW_MS = 1_793_626_400_000;
+
+/** Frozen catalog of the fixture networks, so snapshot refreshes never break tests. */
+export const testCatalog = catalogSchema.parse(fixtureCatalog);
 
 /** Real feeds trimmed to 3 stations: Vélib (1.x), Vélomagg (2.2), Vélo'v (2.3), Naolib (3.0). */
 export const fixtures = {

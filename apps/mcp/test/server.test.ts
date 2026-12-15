@@ -6,6 +6,7 @@ import {
   FIXTURE_NOW_MS as NOW,
   fakeFetch,
   fixtures,
+  testCatalog as catalog,
 } from '../../../packages/gbfs-core/test/helpers';
 import { nearbyOutput, searchOutput, stationOutput } from '../src/schemas';
 import { createServer } from '../src/server';
@@ -13,7 +14,7 @@ import { createServer } from '../src/server';
 let client: Client | undefined;
 
 async function connect(fetch: FetchLike = fakeFetch(fixtures.v1)) {
-  const server = createServer(createGbfsFrance({ fetch, now: () => NOW }));
+  const server = createServer(createGbfsFrance({ catalog, fetch, now: () => NOW }));
   const [clientSide, serverSide] = InMemoryTransport.createLinkedPair();
   client = new Client({ name: 'test', version: '1.0.0' });
   await server.connect(serverSide);

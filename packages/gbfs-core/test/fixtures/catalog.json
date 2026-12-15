@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-11-23T15:44:13.329Z",
+  "source": "https://transport.data.gouv.fr/api/datasets",
+  "networks": [
+    {
+      "id": "disponibilite-en-temps-reel-des-velos-en-libre-service-velomagg-de-montpellier",
+      "slug": "disponibilite-en-temps-reel-des-velos-en-libre-service-velomagg-de-montpellier",
+      "systemId": "velomagg_montpellier",
+      "name": "Vélomagg Montpellier Méditerranée Métropole",
+      "systemName": "Vélomagg (Montpellier)",
+      "title": "VLS Vélomagg Montpellier Méditerranée Métropole",
+      "areas": [
+        "Montpellier Méditerranée Métropole"
+      ],
+      "gbfsVersion": "2.2",
+      "discoveryUrl": "https://gbfs.theta.fifteen.eu/gbfs/montpellier/gbfs.json",
+      "stationCount": 52,
+      "bbox": [
+        43.5583,
+        3.8281,
+        43.6392,
+        3.9635
+      ],
+      "publisher": "Montpellier Méditerranée Métropole",
+      "licence": "odc-odbl",
+      "pageUrl": "https://transport.data.gouv.fr/datasets/disponibilite-en-temps-reel-des-velos-en-libre-service-velomagg-de-montpellier",
+      "updated": "2026-10-19T23:14:27.482467Z"
+    },
+    {
+      "id": "offre-et-temps-reel-du-service-naolib-micromob-de-nantes-metropole-au-format-gbfs",
+      "slug": "offre-et-temps-reel-du-service-naolib-micromob-de-nantes-metropole-au-format-gbfs",
+      "systemId": "chantrerie",
+      "name": "Naolib Micromob'",
+      "systemName": "Naolib Micromob'",
+      "title": "Vélos et trottinettes Naolib micromob Nantes (avec stations)",
+      "areas": [
+        "Nantes Métropole"
+      ],
+      "gbfsVersion": "3.0",
+      "discoveryUrl": "https://api.gbfs.ecovelo.mobi/chantrerie/gbfs.json",
+      "stationCount": 16,
+      "bbox": [
+        47.2163,
+        -1.6506,
+        47.2938,
+        -1.5015
+      ],
+      "publisher": "Nantes Métropole",
+      "licence": "lov2",
+      "pageUrl": "https://transport.data.gouv.fr/datasets/offre-et-temps-reel-du-service-naolib-micromob-de-nantes-metropole-au-format-gbfs",
+      "updated": "2026-11-16T11:12:11.190407Z"
+    },
+    {
+      "id": "offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs",
+      "slug": "offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs",
+      "systemId": "nantes",
+      "name": "Naolib Nantes Métropole",
+      "systemName": "Naolib",
+      "title": "VLS Naolib Nantes Métropole",
+      "areas": [
+        "Nantes Métropole"
+      ],
+      "gbfsVersion": "3.0",
+      "discoveryUrl": "https://api.cyclocity.fr/contracts/nantes/gbfs/v3/gbfs.json",
+      "stationCount": 120,
+      "bbox": [
+        47.1844,
+        -1.5949,
+        47.2463,
+        -1.5204
+      ],
+      "publisher": "Nantes Métropole",
+      "licence": "lov2",
+      "pageUrl": "https://transport.data.gouv.fr/datasets/offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs",
+      "updated": "2026-09-07T01:51:11.675892Z"
+    },
+    {
+      "id": "stations-velov-de-la-metropole-de-lyon-disponibilites-temps-reel",
+      "slug": "stations-velov-de-la-metropole-de-lyon-disponibilites-temps-reel",
+      "systemId": "lyon",
+      "name": "Vélo'v Lyon",
+      "systemName": "Vélov",
+      "title": "VLS Vélo'v Lyon",
+      "areas": [
+        "Métropole de Lyon"
+      ],
+      "gbfsVersion": "2.3",
+      "discoveryUrl": "https://download.data.grandlyon.com/files/rdata/jcd_jcdecaux.jcdvelov/gbfs.json",
+      "stationCount": 466,
+      "bbox": [
+        45.6933,
+        4.7785,
+        45.8876,
+        4.9696
+      ],
+      "publisher": "Métropole de Lyon",
+      "licence": "lov2",
+      "pageUrl": "https://transport.data.gouv.fr/datasets/stations-velov-de-la-metropole-de-lyon-disponibilites-temps-reel",
+      "updated": "2026-11-23T03:14:31.084767Z"
+    },
+    {
+      "id": "velib-velos-et-bornes-disponibilite-temps-reel",
+      "slug": "velib-velos-et-bornes-disponibilite-temps-reel",
+      "systemId": "Paris",
+      "name": "Vélib Paris et communes limitrophes",
+      "systemName": "Paris",
+      "title": "VLS Vélib Paris et communes limitrophes",
+      "areas": [
+        "Île-de-France"
+      ],
+      "gbfsVersion": "1.x",
+      "discoveryUrl": "https://velib-metropole-opendata.smovengo.cloud/opendata/Velib_Metropole/gbfs.json",
+      "stationCount": 1526,
+      "bbox": [
+        48.7433,
+        2.1655,
+        48.9576,
+        2.5383
+      ],
+      "publisher": "Ville de Paris",
+      "licence": "odc-odbl",
+      "pageUrl": "https://transport.data.gouv.fr/datasets/velib-velos-et-bornes-disponibilite-temps-reel",
+      "updated": "2026-11-23T03:59:04.000000Z"
+    }
+  ],
+  "excluded": [
+    {
+      "slug": "angers-trottinettes-velos-et-vae-en-libre-service",
+      "title": "Vélos et trottinettes Pony Angers",
+      "reason": "licence \"notspecified\" is not an open licence served here (lov2, fr-lo, odc-odbl)"
+    }
+  ]
+}

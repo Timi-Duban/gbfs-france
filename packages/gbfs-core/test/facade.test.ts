@@ -2,17 +2,25 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import snapshot from '../data/catalog.json';
 import { createGbfsFrance } from '../src';
 import type { FetchLike, GbfsErrorKind, Result } from '../src';
-import { FIXTURE_NOW_MS as NOW, clone, fakeFetch, feedName, fixtures } from './helpers';
+import {
+  FIXTURE_NOW_MS as NOW,
+  clone,
+  fakeFetch,
+  feedName,
+  fixtures,
+  testCatalog as catalog,
+} from './helpers';
 import type { Feeds } from './helpers';
 
 const VELIB = 'velib-velos-et-bornes-disponibilite-temps-reel';
 const NAOLIB =
-  snapshot.networks.find((n) => n.gbfsVersion === '3.0' && n.name.startsWith('Naolib Nantes'))
-    ?.id ?? '';
+  'offre-et-temps-reel-du-service-velos-en-libre-service-naolib-de-nantes-metropole-au-format-gbfs';
+const MICROMOB =
+  'offre-et-temps-reel-du-service-naolib-micromob-de-nantes-metropole-au-format-gbfs';
 const NEAR_FIRST_VELIB = { lat: 48.866, lon: 2.2757 };
 
 function client(feeds: Feeds, calls: string[] = [], now = () => NOW) {
-  return createGbfsFrance({ fetch: fakeFetch(feeds, calls), now });
+  return createGbfsFrance({ catalog, fetch: fakeFetch(feeds, calls), now });
 }
 
 function errorKind<T>(r: Result<T>): GbfsErrorKind | undefined {
@@ -26,6 +34,11 @@ describe('searchNetworks', () => {
       id: VELIB,
       attribution: { licence: 'odc-odbl', publisher: 'Ville de Paris' },
     });
+    expect(r.ok && r.data.snapshotDate).toBe(catalog.generatedAt);
+  });
+
+  it('defaults to the bundled snapshot', async () => {
+    const r = await createGbfsFrance().searchNetworks('velib');
     expect(r.ok && r.data.snapshotDate).toBe(snapshot.generatedAt);
   });
 });
@@ -134,7 +147,10 @@ describe('typed errors: never throws', () => {
   it('timeout', async () => {
     vi.useFakeTimers();
     const hang: FetchLike = () => new Promise(() => {});
-    const pending = createGbfsFrance({ fetch: hang, now: () => NOW }).getStation(VELIB, '1');
+    const pending = createGbfsFrance({ catalog, fetch: hang, now: () => NOW }).getStation(
+      VELIB,
+      '1',
+    );
     await vi.advanceTimersByTimeAsync(8000);
     expect(errorKind(await pending)).toBe('timeout');
   });
@@ -143,7 +159,7 @@ describe('typed errors: never throws', () => {
     const gbfs = client({});
     const unknown = await gbfs.nearbyStations('nope', NEAR_FIRST_VELIB);
     expect(unknown).toMatchObject({ ok: false, error: { kind: 'unknown-network' } });
-    const excluded = snapshot.excluded[0];
+    const excluded = catalog.excluded[0];
     const r = await gbfs.getStation(excluded?.slug ?? '', '1');
     expect(r).toMatchObject({
       ok: false,
@@ -155,7 +171,7 @@ describe('typed errors: never throws', () => {
     const naolib = fakeFetch(fixtures.v30);
     const fetch: FetchLike = (url, init) =>
       url.includes('velib') ? Promise.reject(new TypeError('down')) : naolib(url, init);
-    const gbfs = createGbfsFrance({ fetch, now: () => NOW });
+    const gbfs = createGbfsFrance({ catalog, fetch, now: () => NOW });
     const [velib, nantes] = await Promise.all([
       gbfs.nearbyStations(VELIB, NEAR_FIRST_VELIB),
       gbfs.nearbyStations(NAOLIB, { lat: 47.2198, lon: -1.5549 }),
@@ -194,7 +210,7 @@ describe('nearbyStationsAround', () => {
 
   it('keeps answering when one candidate fails, and errors when all do', async () => {
     const down: FetchLike = () => Promise.reject(new TypeError('down'));
-    const r = await createGbfsFrance({ fetch: down, now: () => NOW }).nearbyStationsAround(
+    const r = await createGbfsFrance({ catalog, fetch: down, now: () => NOW }).nearbyStationsAround(
       NEAR_FIRST_VELIB,
     );
     expect(errorKind(r)).toBe('unreachable');
@@ -204,6 +220,7 @@ describe('nearbyStationsAround', () => {
     const micromobDown: FetchLike = (url, init) =>
       url.includes('chantrerie') ? Promise.reject(new TypeError('down')) : naolib(url, init);
     const partial = await createGbfsFrance({
+      catalog,
       fetch: micromobDown,
       now: () => NOW,
     }).nearbyStationsAround({ lat: 47.2198, lon: -1.5549 });
@@ -222,7 +239,6 @@ describe('nearbyStationsAround', () => {
 
   it('orders networks by their nearest station', async () => {
     const at = { lat: 47.2198, lon: -1.5549 };
-    const micromobId = snapshot.networks.find((n) => n.discoveryUrl.includes('chantrerie'))?.id;
     // Micromob gets its own feed URLs, with every station moved onto the point.
     const gbfs: unknown = JSON.parse(
       JSON.stringify(fixtures.v30.gbfs).replaceAll(
@@ -236,9 +252,9 @@ describe('nearbyStationsAround', () => {
     const naolib = fakeFetch(fixtures.v30);
     const fetch: FetchLike = (url, init) =>
       /chantrerie|micromob\.test/.test(url) ? micromob(url, init) : naolib(url, init);
-    const r = await createGbfsFrance({ fetch, now: () => NOW }).nearbyStationsAround(at);
+    const r = await createGbfsFrance({ catalog, fetch, now: () => NOW }).nearbyStationsAround(at);
     if (!r.ok) throw new Error(r.error.message);
-    expect(r.data.results.map((n) => n.network.id)).toEqual([micromobId, NAOLIB]);
+    expect(r.data.results.map((n) => n.network.id)).toEqual([MICROMOB, NAOLIB]);
     expect(r.data.results.map((n) => n.nearestDistanceMeters)).toEqual([0, expect.any(Number)]);
   });
 });

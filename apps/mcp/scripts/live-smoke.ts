@@ -6,11 +6,11 @@ import { nearbyOutput, searchOutput } from '../src/schemas';
 
 const server = fileURLToPath(new URL('../dist/index.js', import.meta.url));
 
-// Vélib (GBFS 1.x) and Vélo'v (2.3) and Naolib Nantes (3.0), each near a central station.
+// Vélib (GBFS 1.x), Vélo'v (2.3) and Le Vélo TBM Bordeaux (3.0), each near a central station.
 const CASES = [
   { query: 'Vélib', lat: 48.8566, lon: 2.3522 },
   { query: "Vélo'v", lat: 45.7578, lon: 4.832 },
-  { query: 'Naolib Nantes', lat: 47.2184, lon: -1.5536 },
+  { query: 'Le Vélo TBM', lat: 44.8427, lon: -0.5744 },
 ];
 
 const client = new Client({ name: 'live-smoke', version: '1.0.0' });
