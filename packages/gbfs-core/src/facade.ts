@@ -65,7 +65,7 @@ const maxDistanceOf = (opts: { maxDistanceMeters?: number }) =>
 
 /** Facade: a few calls hiding catalog, version Adapters, feed join, cache and errors. */
 export function createGbfsFrance(options: GbfsFranceOptions = {}): GbfsFrance {
-  const catalog = loadCatalog();
+  const catalog = options.catalog ?? loadCatalog();
   const now = options.now ?? (() => Date.now());
   const defaultFetch: FetchLike = (url, init) => fetch(url, init);
   const loader = new FeedLoader({

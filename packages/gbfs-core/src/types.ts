@@ -139,8 +139,12 @@ export type FetchLike = (
   init: { signal: AbortSignal; headers: Record<string, string> },
 ) => Promise<{ ok: boolean; status: number; json(): Promise<unknown> }>;
 
+export type { Catalog };
+
 export interface GbfsFranceOptions {
   fetch?: FetchLike;
+  /** Network catalog; defaults to the bundled transport.data.gouv.fr snapshot. */
+  catalog?: Catalog;
   /** Rewrites feed URLs before fetching (e.g. through a CORS proxy on web). */
   resolveUrl?: (url: string) => string;
   /** Clock in epoch milliseconds. */
