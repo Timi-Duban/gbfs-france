@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:05:30.481Z",
+  "generatedAt": "2026-12-21T12:42:14.056Z",
   "source": "https://transport.data.gouv.fr/api/datasets",
   "networks": [
     {
@@ -48,7 +48,7 @@
       "publisher": "Valence Romans Mobilités",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/ce-jeu-de-donnees-contient-la-liste-et-lemplacement-des-velostations-en-libres-service-du-service-libelo-appartenant-a-valence-romans-mobilites",
-      "updated": "2026-12-15T02:39:32.574804Z"
+      "updated": "2026-12-21T00:40:28.483330Z"
     },
     {
       "id": "choletbus-2-roues-vaels",
@@ -158,7 +158,7 @@
       ],
       "gbfsVersion": "2.3",
       "discoveryUrl": "https://gbfs.urbansharing.com/lovelolibreservice.fr/gbfs.json",
-      "stationCount": 129,
+      "stationCount": 131,
       "bbox": [
         49.3922,
         1.034,
@@ -168,7 +168,7 @@
       "publisher": "Métropole Rouen Normandie",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/donnees-statiques-et-temps-reel-du-service-de-vls-lovelo-metropole-rouen-normandie",
-      "updated": "2026-12-14T17:41:51.000000Z"
+      "updated": "2026-12-21T03:09:16.000000Z"
     },
     {
       "id": "donnees-velopop-temps-reel-sur-lagglomeration-du-grand-avignon-velos-electriques-en-libre-service",
@@ -192,7 +192,7 @@
       "publisher": "Grand Avignon",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/donnees-velopop-temps-reel-sur-lagglomeration-du-grand-avignon-velos-electriques-en-libre-service",
-      "updated": "2026-11-12T04:37:13.990786Z"
+      "updated": "2026-12-20T17:44:52.988032Z"
     },
     {
       "id": "etat-des-stations-de-velos-en-libre-service-c-velo-gbfs-du-syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-1",
@@ -216,7 +216,7 @@
       "publisher": "Clermont Auvergne Métropole",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/etat-des-stations-de-velos-en-libre-service-c-velo-gbfs-du-syndicat-mixte-des-transports-en-commun-de-lagglomeration-clermontoise-smtc-ac-1",
-      "updated": "2026-12-14T20:16:31.643869Z"
+      "updated": "2026-12-20T19:02:40.062962Z"
     },
     {
       "id": "flux-gbfs-montenvelo",
@@ -240,7 +240,7 @@
       "publisher": "Communauté de communes Pays du Mont-Blanc ",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/flux-gbfs-montenvelo",
-      "updated": "2026-11-08T23:37:57.197775Z"
+      "updated": "2026-12-20T19:04:54.962989Z"
     },
     {
       "id": "flux-temps-reel-velivert",
@@ -264,7 +264,7 @@
       "publisher": "Saint-Etienne Métropole",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/flux-temps-reel-velivert",
-      "updated": "2026-12-15T03:51:05.736867Z"
+      "updated": "2026-12-21T04:11:23.748249Z"
     },
     {
       "id": "gbfs-tempo-velo",
@@ -336,7 +336,7 @@
       "publisher": "Métropole Européenne de Lille ",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/ilevia-vlille-disponibilite-en-temps-reel",
-      "updated": "2026-12-14T18:56:04.000000Z"
+      "updated": "2026-12-20T18:53:05.000000Z"
     },
     {
       "id": "liste-api-ecovelo-pour-stations-velyceo-electriques-sur-saint-nazaire-agglo",
@@ -432,7 +432,7 @@
       "publisher": "Optymo - Belfort",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/optymo-velo-en-libre-service",
-      "updated": "2026-12-14T16:00:00.331710Z"
+      "updated": "2026-12-20T16:11:04.221889Z"
     },
     {
       "id": "rubisvelo-velos-a-assistance-electrique-en-libre-service-de-grand-bourg-agglomeration",
@@ -504,7 +504,7 @@
       "publisher": "Bordeaux Métropole",
       "licence": "fr-lo",
       "pageUrl": "https://transport.data.gouv.fr/datasets/station-le-velo-en-temps-reel-1",
-      "updated": "2026-12-15T00:09:39.000000Z"
+      "updated": "2026-12-21T02:52:34.137215Z"
     },
     {
       "id": "stations-de-velo-en-libre-service-velocite-sur-mulhouse-flux-gbfs",
@@ -552,7 +552,7 @@
       "publisher": "Eurométropole de Strasbourg",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/stations-en-libre-service-velhop-flux-gbfs",
-      "updated": "2026-12-15T00:40:52.000000Z"
+      "updated": "2026-12-20T15:46:57.000000Z"
     },
     {
       "id": "stations-velo-en-libre-service-vls-de-la-roche-sur-yon",
@@ -672,7 +672,7 @@
       "publisher": "Métropole de Lyon",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/stations-velov-de-la-metropole-de-lyon-disponibilites-temps-reel",
-      "updated": "2026-12-15T02:21:57.018725Z"
+      "updated": "2026-12-15T23:35:28.935806Z"
     },
     {
       "id": "ti-velo-1",
@@ -720,7 +720,7 @@
       "publisher": "Ville de Paris",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velib-velos-et-bornes-disponibilite-temps-reel",
-      "updated": "2026-12-15T03:59:05.000000Z"
+      "updated": "2026-12-21T04:02:06.000000Z"
     },
     {
       "id": "velo-a-assistance-electrique-en-libre-service",
@@ -758,7 +758,7 @@
       ],
       "gbfsVersion": "2.2",
       "discoveryUrl": "https://gbfs.partners.fifteen.eu/gbfs/brest/gbfs.json",
-      "stationCount": 47,
+      "stationCount": 48,
       "bbox": [
         48.3604,
         -4.621,
@@ -768,7 +768,7 @@
       "publisher": "Brest métropole",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velo-a-assistance-electrique-en-libre-service-velozef-en-temps-reel",
-      "updated": "2026-12-14T17:20:04.458710Z"
+      "updated": "2026-12-16T20:27:35.485215Z"
     },
     {
       "id": "velo-en-libre-service-de-la-ville-damiens",
@@ -792,7 +792,7 @@
       "publisher": "Amiens Métropole - Communauté d'Agglomération",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velo-en-libre-service-de-la-ville-damiens",
-      "updated": "2026-12-14T17:47:46.093422Z"
+      "updated": "2026-12-21T01:16:54.364479Z"
     },
     {
       "id": "velo-en-libre-service-du-star-au-standard-gbfs",
@@ -816,7 +816,7 @@
       "publisher": "STAR",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velo-en-libre-service-du-star-au-standard-gbfs",
-      "updated": "2026-12-14T19:58:11.000000Z"
+      "updated": "2026-12-21T01:04:12.000000Z"
     },
     {
       "id": "velos-a-assistance-electrique-en-libre-service-argeles-sur-mer-velo-daqui-1",
@@ -854,7 +854,7 @@
       ],
       "gbfsVersion": "3.0",
       "discoveryUrl": "https://api.gbfs.ecovelo.mobi/capcotentin/gbfs.json",
-      "stationCount": 52,
+      "stationCount": 53,
       "bbox": [
         49.5036,
         -1.7376,
@@ -1071,17 +1071,17 @@
       ],
       "gbfsVersion": "2.2",
       "discoveryUrl": "https://gbfs.partners.fifteen.eu/gbfs/2.2/pompey/en/gbfs.json",
-      "stationCount": 31,
+      "stationCount": 32,
       "bbox": [
         48.7271,
         6.0457,
-        48.8009,
+        48.8159,
         6.2342
       ],
       "publisher": "Bassin de Pompey",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velos-a-assistance-electrique-en-libre-service-velomoove-bassin-de-pompey",
-      "updated": "2026-12-15T02:48:36.398764Z"
+      "updated": "2026-12-21T04:18:57.346933Z"
     },
     {
       "id": "velos-a-assistance-electrique-en-libre-service-vernou-en-sologne-vernou-velo",
@@ -1129,7 +1129,7 @@
       "publisher": "VICHY COMMUNAUTE",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velos-en-libre-service-vivelo",
-      "updated": "2026-12-14T21:26:00.678935Z"
+      "updated": "2026-12-20T06:52:28.923635Z"
     },
     {
       "id": "velotoulouse-velo-en-libre-service-au-standard-gbfs",
@@ -1153,7 +1153,7 @@
       "publisher": "Toulouse métropole",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/velotoulouse-velo-en-libre-service-au-standard-gbfs",
-      "updated": "2026-12-15T03:32:02.000000Z"
+      "updated": "2026-12-21T03:32:02.000000Z"
     },
     {
       "id": "vls-aqta-auray-quiberon-terre-atlantique",
@@ -1225,7 +1225,7 @@
       "publisher": "Nouvelle-Aquitaine Mobilités",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/vls-ca-bassin-de-brive-velibeo",
-      "updated": "2026-12-14T00:00:00.000000Z"
+      "updated": "2026-12-18T00:00:00.000000Z"
     },
     {
       "id": "vls-ca-du-libournais-calivelo",
@@ -1249,7 +1249,7 @@
       "publisher": "Nouvelle-Aquitaine Mobilités",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/vls-ca-du-libournais-calivelo",
-      "updated": "2026-12-14T00:00:00.000000Z"
+      "updated": "2026-12-18T00:00:00.000000Z"
     },
     {
       "id": "vls-ca-grand-angouleme",
@@ -1297,7 +1297,7 @@
       "publisher": "Nouvelle-Aquitaine Mobilités",
       "licence": "odc-odbl",
       "pageUrl": "https://transport.data.gouv.fr/datasets/vls-ca-grand-perigueux-perivelo",
-      "updated": "2026-12-14T00:00:00.000000Z"
+      "updated": "2026-12-18T00:00:00.000000Z"
     },
     {
       "id": "vls-tlp-mobilites",
@@ -1335,7 +1335,7 @@
       ],
       "gbfsVersion": "2.2",
       "discoveryUrl": "https://gbfs.partners.fifteen.eu/gbfs/velo-fluo/gbfs.json",
-      "stationCount": 52,
+      "stationCount": 51,
       "bbox": [
         47.5905,
         3.4936,
@@ -1345,7 +1345,7 @@
       "publisher": "Fluo Grand Est",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/vls-velo-fluo-grand-est",
-      "updated": "2026-12-15T03:35:01.378849Z"
+      "updated": "2026-12-21T04:15:28.259046Z"
     },
     {
       "id": "vls-vertuose-longwy",
@@ -1393,7 +1393,7 @@
       "publisher": "Communauté d'Agglomération d'Epinal",
       "licence": "lov2",
       "pageUrl": "https://transport.data.gouv.fr/datasets/vls-vilvolt-agglomeration-depinal",
-      "updated": "2026-11-11T11:50:24.506991Z"
+      "updated": "2026-12-19T19:52:26.857205Z"
     },
     {
       "id": "zebullo-stations-de-velos-en-libre-service-a-reims-2",
